@@ -776,12 +776,15 @@
       esc(f.q) +
       '">' +
       '</div>' +
+      '<div class="sort-row">' +
+      '<label class="sort-label" for="invSort">並び替え</label>' +
       '<select id="invSort" aria-label="並び替え">' +
       '<option value="expiry"' + (f.sort === 'expiry' ? ' selected' : '') + '>期限が近い順</option>' +
       '<option value="qty"' + (f.sort === 'qty' ? ' selected' : '') + '>数量が少ない順</option>' +
       '<option value="name"' + (f.sort === 'name' ? ' selected' : '') + '>品名順</option>' +
       '<option value="updated"' + (f.sort === 'updated' ? ' selected' : '') + '>更新が新しい順</option>' +
       '</select>' +
+      '</div>' +
       '</div>' +
       '<div class="filter-row">' +
       '<select id="invCat" aria-label="カテゴリ">' +
