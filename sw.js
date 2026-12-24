@@ -1,7 +1,7 @@
 /**
  * Service Worker - アプリ本体のオフラインキャッシュ（災害時・圏外対策）
  */
-const CACHE_NAME = 'bousai-stock-shell-v2';
+const CACHE_NAME = 'bousai-stock-shell-v5';
 const APP_SHELL = [
   './',
   './index.html',
